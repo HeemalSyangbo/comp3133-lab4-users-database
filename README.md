@@ -10,15 +10,6 @@ This project is a simple REST API built with `express` and `mongoose` for COMP 3
 npm install
 ```
 
-- **Create `.env` file (optional)**
-
-If you do not want to hard‑code the connection string, create a `.env` file in the project root:
-
-```bash
-MONGO_URI=mongodb+srv://HeemalSyangbo:Heemal123@cluster0.zzbqswi.mongodb.net/?appName=Cluster0
-PORT=3001
-```
-
 ### Run the server
 
 ```bash
