@@ -1,0 +1,67 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.5.1
+2 info using node@v24.7.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/heemalsyangbo/Desktop/winter2026/comp3133/Lab Exercises/lab4/lab4_users_database/.npmrc
+5 silly config load:file:/Users/heemalsyangbo/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" "./.npm-cache" "--no-audit" "--fund" "false"
+9 verbose logfile logs-max:10 dir:/Users/heemalsyangbo/Desktop/winter2026/comp3133/Lab Exercises/lab4/lab4_users_database/.npm-cache/_logs/2026-02-13T11_25_23_354Z-
+10 verbose logfile /Users/heemalsyangbo/Desktop/winter2026/comp3133/Lab Exercises/lab4/lab4_users_database/.npm-cache/_logs/2026-02-13T11_25_23_354Z-debug-0.log
+11 silly logfile done cleaning log files
+12 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with ENOTFOUND
+13 http fetch GET https://registry.npmjs.org/npm attempt 2 failed with ENOTFOUND
+14 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+15 silly idealTree buildDeps
+16 silly fetch manifest dotenv@^17.3.1
+17 silly packumentCache full:https://registry.npmjs.org/dotenv cache-miss
+18 http fetch GET https://registry.npmjs.org/dotenv attempt 1 failed with ENOTFOUND
+19 http fetch GET https://registry.npmjs.org/dotenv attempt 2 failed with ENOTFOUND
+20 http fetch GET https://registry.npmjs.org/npm attempt 3 failed with ENOTFOUND
+21 http fetch GET https://registry.npmjs.org/dotenv attempt 3 failed with ENOTFOUND
+22 silly fetch manifest express@^4.19.2
+23 silly packumentCache full:https://registry.npmjs.org/express cache-miss
+24 http fetch GET https://registry.npmjs.org/express attempt 1 failed with ENOTFOUND
+25 http fetch GET https://registry.npmjs.org/express attempt 2 failed with ENOTFOUND
+26 http fetch GET https://registry.npmjs.org/express attempt 3 failed with ENOTFOUND
+27 silly fetch manifest mongoose@^9.2.1
+28 silly packumentCache full:https://registry.npmjs.org/mongoose cache-miss
+29 http fetch GET https://registry.npmjs.org/mongoose attempt 1 failed with ENOTFOUND
+30 http fetch GET https://registry.npmjs.org/mongoose attempt 2 failed with ENOTFOUND
+31 http fetch GET https://registry.npmjs.org/mongoose attempt 3 failed with ENOTFOUND
+32 silly fetch manifest nodemon@^3.1.11
+33 silly packumentCache full:https://registry.npmjs.org/nodemon cache-miss
+34 http fetch GET https://registry.npmjs.org/nodemon attempt 1 failed with ENOTFOUND
+35 http fetch GET https://registry.npmjs.org/nodemon attempt 2 failed with ENOTFOUND
+36 http fetch GET https://registry.npmjs.org/nodemon attempt 3 failed with ENOTFOUND
+37 silly placeDep ROOT dotenv@ OK for: lab4_users_database@1.0.0 want: ^17.3.1
+38 silly placeDep ROOT express@ OK for: lab4_users_database@1.0.0 want: ^4.19.2
+39 silly placeDep ROOT mongoose@ OK for: lab4_users_database@1.0.0 want: ^9.2.1
+40 silly placeDep ROOT nodemon@ OK for: lab4_users_database@1.0.0 want: ^3.1.11
+41 verbose type system
+42 verbose stack FetchError: request to https://registry.npmjs.org/dotenv failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+42 verbose stack     at ClientRequest.<anonymous> (/usr/local/lib/node_modules/npm/node_modules/minipass-fetch/lib/index.js:130:14)
+42 verbose stack     at ClientRequest.emit (node:events:508:28)
+42 verbose stack     at emitErrorEvent (node:_http_client:107:11)
+42 verbose stack     at _destroy (node:_http_client:954:9)
+42 verbose stack     at onSocketNT (node:_http_client:974:5)
+42 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+43 error code ENOTFOUND
+44 error syscall getaddrinfo
+45 error errno ENOTFOUND
+46 error network request to https://registry.npmjs.org/dotenv failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+47 error network This is a problem related to network connectivity.
+47 error network In most cases you are behind a proxy or have bad network settings.
+47 error network
+47 error network If you are behind a proxy, please make sure that the
+47 error network 'proxy' config is set properly.  See: 'npm help config'
+48 silly unfinished npm timer reify 1770981975008
+49 silly unfinished npm timer reify:loadTrees 1770981975013
+50 verbose cwd /Users/heemalsyangbo/Desktop/winter2026/comp3133/Lab Exercises/lab4/lab4_users_database
+51 verbose os Darwin 25.2.0
+52 verbose node v24.7.0
+53 verbose npm  v11.5.1
+54 verbose exit 1
+55 verbose code 1
+56 error A complete log of this run can be found in: /Users/heemalsyangbo/Desktop/winter2026/comp3133/Lab Exercises/lab4/lab4_users_database/.npm-cache/_logs/2026-02-13T11_25_23_354Z-debug-0.log
